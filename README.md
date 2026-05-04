@@ -1,16 +1,23 @@
-## Hi there 👋
+👋 Hello, I'm Rauhan Kniess
 
-<!--
-**RAUHANKM/rauhankm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Technology student passionate about software development and building digital solutions.
 
-Here are some ideas to get you started:
+💻 Currently focused on internship opportunities in:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Full Stack Development
+Back-end Development
+Mobile Development
+Game Development
+
+🚀 Interested in creating modern applications, scalable APIs, intuitive interfaces, and interactive user experiences.
+
+🛠️ Technologies and areas I enjoy studying:
+Java • JavaScript • React • Node.js • Spring Boot • MySQL • REST APIs • Git • Mobile Development • Game Development
+
+📚 Always learning new technologies and improving my skills as a developer.
+
+🎯 Goal: gain professional experience, work on challenging projects, and grow in the tech industry.
+
+📫 Contact
+LinkedIn: www.linkedin.com/in/rauhan-kniess-a7667730b
+Email: rauhan.km@outlook.com
