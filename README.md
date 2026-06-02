@@ -12,7 +12,7 @@ Game Development
 🚀 Interested in creating modern applications, scalable APIs, intuitive interfaces, and interactive user experiences.
 
 🛠️ Technologies and areas I enjoy studying:
-Java • JavaScript • React • Node.js • Spring Boot • MySQL • REST APIs • Git • Mobile Development • Game Development
+Java • JavaScript • React • Node.js • Mobile Development • Game Development
 
 📚 Always learning new technologies and improving my skills as a developer.
 
